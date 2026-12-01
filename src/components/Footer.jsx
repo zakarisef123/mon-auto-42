@@ -20,7 +20,10 @@ export default function Footer() {
             <a href="#devis">Devis</a>
             <a href="/mentions-legales.html">Mentions légales</a>
           </nav>
-          <p className="footer__copy">© {new Date().getFullYear()} Mon Auto 42. Tous droits réservés.</p>
+          <p className="footer__copy">
+            © {new Date().getFullYear()} Mon Auto 42. Tous droits réservés. · Site réalisé par{" "}
+            <a href="https://nextvaluedigital.com/" target="_blank" rel="noopener">Next Value Digital</a>
+          </p>
         </div>
       </footer>
 
